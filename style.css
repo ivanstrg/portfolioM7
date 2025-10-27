@@ -10,7 +10,7 @@ body {
     margin: 0;
     height: 100vh;
     padding: 0 10%;
-    background: url(photo-1528353518104-dbd48bee7bc4.jpeg) no-repeat;
+    background: url(mountains-4.jpg) no-repeat;
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
@@ -141,7 +141,6 @@ video
     bottom: 0;
     left: 0;
     width: 100%;
-    padding: 5px 10%;
     background: #000000;
     color: #ededed;
     text-align: center;
