@@ -1,0 +1,253 @@
+/* Basic CSS file */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: poppins, sans-serif ;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    padding: 0 10%;
+    background: url(photo-1528353518104-dbd48bee7bc4.jpeg) no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat; /* évite la répétition */
+    background-attachment: fixed; /* effet fixe */
+    background-color: #000; 
+
+    color: #84898c;
+}
+.content {
+    margin-top: 6em;
+    line-height: 1.6;
+    font-size: 18px;
+    margin-bottom: 10em;
+}
+.content h1 {
+    color: aquamarine;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.content h2 {
+    color: rgb(93, 110, 223);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.content p {
+    font-size: 20px;
+    margin-top: 0em;
+    color: aqua;
+}
+
+
+.btn-group {
+    margin-top: 2em;
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+    width: 345px;
+    height: 50px;
+}
+.btn-group a {
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 170px;
+    height: 100%;
+    border: 2px solid aqua;
+    border-radius: 8px;
+    font-size: 19px;
+    color: aqua;
+    text-decoration: none;
+    font-weight: 600;
+    overflow: hidden;
+}
+.btn-group a:hover
+{
+    color: #3647af;
+}
+.btn-group a::before
+{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background: aqua;
+    z-index: -1;
+    transition: .5s;
+
+}
+.btn-group a:hover::before
+{
+    width: 100%;
+}
+
+.header
+{
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 10%;
+    background: #161d4a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+
+}
+video
+{
+    display: flex;
+    align-items: center;
+    width: 500px;
+    display: block;
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.navbar a
+{
+    font-size: 20px;
+    color: #ededed;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+    text-decoration: none;
+}
+
+.navbar a:hover,
+.navbar a.pageactive
+{
+    color: aquamarine;
+}
+
+.logo 
+{
+    width: 65px;
+    height: 55px;
+}
+.footer
+{
+    margin-top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px 10%;
+    background: #000000;
+    color: #ededed;
+    text-align: center;
+    font-size: 18px;
+}
+
+
+.categories 
+{ 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 40px 0;
+}
+.category 
+{ 
+    width: 350px;
+    background: transparent;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform .2s ease;
+}
+.category:hover 
+{ 
+    transform: scale(1.05);
+}
+
+.category img 
+{ 
+    width:100%; 
+    height: auto; 
+    object-fit:cover; 
+    display:flex; 
+}
+.category h2 { 
+    padding:7px; 
+    text-align: center;
+    color :aqua;
+    background:#000000; 
+    opacity: 0.7;
+}
+
+#lightbox 
+{ 
+    position:fixed; 
+    inset:0; display:flex; 
+    justify-content:center; 
+    align-items:center; 
+    background:rgba(0,0,0,0.9); 
+    z-index:1000; 
+    opacity:0; 
+    pointer-events:none; 
+    transition: opacity 0.3s ease; 
+}
+#lightbox.visible 
+{ 
+    opacity:1; 
+    pointer-events:auto; 
+}
+#lightbox-figure 
+{ 
+    margin:0; 
+}
+#lightbox-image 
+{ 
+    max-width:90%; 
+    max-height:80vh; 
+    border-radius:8px; 
+}
+#close 
+{ 
+    position:fixed; 
+    top:18px; 
+    right:24px; 
+    background:transparent; 
+    border:none; 
+    color:white; 
+    font-size:24px; 
+    cursor:pointer; 
+}
+.arrow 
+{ 
+    position:fixed; 
+    top:50%; 
+    transform:translateY(-50%); 
+    background:transparent; 
+    border:none; 
+    color:white; 
+    font-size:32px; 
+    cursor:pointer; 
+}
+#prev 
+{ 
+    left:20px; 
+} 
+#next 
+{ 
+    right:20px; 
+}
+#lightbox-caption 
+{ 
+    color:#ddd; 
+    text-align:center; 
+    margin-top:8px; 
+}

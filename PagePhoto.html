@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+
+    <title>Kiran.S Draw</title>
+    <link rel="icon" type="image/x-icon" href="logo.png">
+</head>
+
+<body data-section="photo">
+
+    <header class="header">
+        <img src="logo.png" class="logo">
+        <nav class ="navbar">
+            <a href="Home.html">Home</a>
+            <a href="PagePhoto.html"class ="pageactive">Photo</a>
+            <a href="PageDessin.html">Dessin</a>
+            <a href="Page2.html">Modélisation</a>
+        </nav>
+    </header>
+    
+    <main class="content">
+
+        <h1>Mes projets Photo</h1>
+        <!-- 
+        class categories contient toute les "category" qui seront affichées 
+        dans la lightbox ainsi que dans le menu de la page concerné. 
+        Chaque "category" doit avoir un attribut data-folder qui contient le chemin
+        vers le dossier où sont stockées les images de cette catégorie.
+        le but étant de pouvoir charger dynamiquement les images dans la lightbox
+        -->
+        <div class="categories">
+            <div class="category" data-folder="portrait">
+                <img src="images/photo/portrait/p1.jpg" alt="Aperçu Portraits">
+                <h2>Portraits</h2>
+            </div>
+
+            <div class="category" data-folder="paysage">
+                <img src="images/photo/paysage/l1.jpg" alt="Aperçu Paysages">
+                <h2>Paysages</h2>
+            </div>
+        </div>
+
+        <h1>Matériel et logiciel</h1>
+        <p>Pour la photo j'utilise un Canon 60D mon premier appareil, un reflex numérique qui m'a permis de découvrir la photographie.</p>
+        <p>pour le moment je fais surtout pas mal de paysage et un peu de portrait. pour ce qui est du traitement de l'image j'utilise un editeur raw qui s'appelle rapidRaw.</p>
+        
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Kiran.sDraw. Tous droits réservés.</p>
+    </footer>
+      <script src="script.js" defer></script>
+
+</body>
+
+
+
+
+<!--
+l'id lightbox permet de gérer l'affichage des images en plein écran
+il est caché par défaut et s'affiche lorsque l'utilisateur clique sur une image
+il contient des boutons pour naviguer entre les images et pour fermer la lightbox
+chaque flèche a un ID pour pouvoir les cibler en JS.
+-->
+ <div id="lightbox" class="hidden" aria-hidden="true">
+    <button id="close" aria-label="Fermer">✕</button>
+    <button id="prev" class="arrow" aria-label="Précédent">‹</button>
+    <button id="next" class="arrow" aria-label="Suivant">›</button>
+
+    <figure id="lightbox-figure">
+        <img id="lightbox-image" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    </div>
+</html>
